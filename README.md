@@ -17,7 +17,12 @@ can replace it without code changes.
 
 <img width="1080" height="1350" alt="slide_04" src="https://github.com/user-attachments/assets/3b4ce1a6-c35b-4039-bf1a-743c221fd538" />
 
-<img width="1080" height="1350" alt="slide_05" src="https://github.com/user-attachments/assets/a86536b0-2be5-45b2-978e-5a103ec46b24" />
+<img width="1080" height="1350" alt="slide_09" src="https://github.com/user-attachments/assets/968440e4-3098-4686-9e32-0d25cd54e639" />
+
+
+<img width="1080" height="1350" alt="slide_12" src="https://github.com/user-attachments/assets/e009b4c9-c448-4a24-8c52-b64df6a83b31" />
+
+
 
 [SupplyLens_carousel.pdf](https://github.com/user-attachments/files/35566672/SupplyLens_carousel.pdf)
 
