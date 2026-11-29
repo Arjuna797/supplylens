@@ -9,6 +9,17 @@ MSEG, EKKO, EKPO, EKET, EKBE, RBKP, RSEG, LFA1 …). A real SE16N / CDS / OData 
 can replace it without code changes.
 
 ![Overview](docs/screenshots/01_overview.png)
+<img width="1080" height="1350" alt="slide_01" src="https://github.com/user-attachments/assets/467c0710-94f1-41c3-be63-d04d74b358da" />
+
+<img width="1080" height="1350" alt="slide_02" src="https://github.com/user-attachments/assets/b4cc4296-5725-4fdb-8728-016ea61f6660" />
+
+<img width="1080" height="1350" alt="slide_03" src="https://github.com/user-attachments/assets/0a23336e-1145-4ac0-93dd-67c5b53e4805" />
+
+<img width="1080" height="1350" alt="slide_04" src="https://github.com/user-attachments/assets/3b4ce1a6-c35b-4039-bf1a-743c221fd538" />
+
+<img width="1080" height="1350" alt="slide_05" src="https://github.com/user-attachments/assets/a86536b0-2be5-45b2-978e-5a103ec46b24" />
+
+[SupplyLens_carousel.pdf](https://github.com/user-attachments/files/35566672/SupplyLens_carousel.pdf)
 
 ---
 
