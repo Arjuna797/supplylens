@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+
+# Generated on first run (deterministic, seed 42) - keep the repo light
+data/raw/*.csv
+data/processed/*.csv
+models/*.joblib
+models/metrics.json
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!models/.gitkeep
