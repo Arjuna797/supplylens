@@ -176,14 +176,6 @@ Metrics are written to `models/metrics.json` on every training run.
 
 ---
 
-## Deploy so it stays live
-
-**Streamlit Community Cloud (free):** push this folder to a GitHub repo, go to
-share.streamlit.io → *New app*, and pick `app.py`. Generated CSVs and models are git-ignored, so the
-app rebuilds them on its first start (deterministic, seed 42).
-
-**Docker / any VM:** `docker build -t sap-mm-dashboard . && docker run -p 8501:8501 sap-mm-dashboard`.
-
 ---
 
 ## SAC → Streamlit mapping
@@ -197,4 +189,4 @@ app rebuilds them on its first start (deterministic, seed 42).
 | Numeric point / KPI tile | `kpi_row()` with sparkline and target meter |
 | Smart Predict | `src/ml/` (forecast, classification, anomaly detection) |
 
-*All company, vendor and material names are fictional.*
+*Disclaimer: This project uses a synthetically generated dataset modelled on standard SAP MM table structures. All company, vendor and material names, figures and transactions are fictitious, and any resemblance to real entities is coincidental.*
